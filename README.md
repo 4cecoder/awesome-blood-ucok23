@@ -40,12 +40,17 @@ Straight from the source at Anomaly.
 - [blood-lang.org](https://blood-lang.org) - Official website for the Blood programming language.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - Official self-hosting compiler, standard library, first-party packages, and CLI tools.
 - [anomalyco/blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, Zig, and Rattle.
+- [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) - Track public Blood repositories on GitHub, written in Blood.
 - [anomalyco/bpack](https://github.com/anomalyco/bpack) - Build Linux OCI images from Dockerfiles in Blood without Docker, BuildKit, or a daemon.
 - [anomalyco/casket](https://github.com/anomalyco/casket) - Native build isolation for Linux and macOS, written in Blood.
+- [anomalyco/crypt](https://github.com/anomalyco/crypt) - Fast, private desktop and browser email client written in Blood.
 - [anomalyco/homebrew-tap](https://github.com/anomalyco/homebrew-tap) - Official Homebrew tap for installing Anomaly tools including `blood-tools`.
+- [anomalyco/thermite](https://github.com/anomalyco/thermite) - Infrastructure as code for agents, with a Blood library.
 - [anomalyco/thorn](https://github.com/anomalyco/thorn) - Package manager and build system with JavaScript recipes, written in Blood.
 - [anomalyco/thorn-packages](https://github.com/anomalyco/thorn-packages) - Default package registry for Thorn.
 - [Blood Coding Agent Skill](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Concise language reference and workflow instructions built for AI coding agents.
+- [Blood Hex](https://anoma.ly/hex/blood) - Interactive Blood Hex `4.0.0-beta.5` rewrite of local voice dictation for macOS on Apple silicon.
+- [Blood Releases](https://github.com/anomalyco/blood/releases) - Official compiler releases, including `v0.0.23`, `v0.0.24`, and experimental Windows x86_64 builds.
 
 ## Documentation & Learning
 
@@ -56,11 +61,15 @@ Know your blood type before you ship.
 Built directly into the `blood` CLI (`blood guide <topic>`) and readable online:
 
 - [Blood Guides Index](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - Overview of all built-in offline reference cards (`language`, `ownership`, `effects`, `bytes`, `packages`, `concurrency`, `testing`, `ui`, `perf`, `ffi`, `style`, `naming`, `traps`).
+- [Bytes Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/bytes.md) - Bytes, slices, `str` versus `Vec<u8>`, copies versus borrows, UTF-8, and `Reader`/`Writer`.
 - [Language Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/language.md) - Syntax, types, structs, enums, pattern matching, traits, generics, loops, closures, and visibility.
+- [Naming Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/naming.md) - Canonical vocabulary, lookup and ownership suffixes, predicates, and avoiding stutter.
 - [Ownership Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/ownership.md) - Borrows, `mut`/`move` at call sites, linear types, views, and the clone ladder.
+- [Packages Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/packages.md) - `package.blood`, `workspace.blood`, `blood pkg`, `blood toolchain`, and first-party packages.
 - [Effects Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/effects.md) - Typed effects (`needs`/`fails`/`provide`), `try`/`catch`, `?`/`??`, `defer`/`errdefer`, and diagnostics.
 - [Concurrency Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/concurrency.md) - `Tasks`, `PoolTasks`, scoped parallelism, channels, `Mutex`, atomics, and cancellation.
 - [Testing & Verification Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/testing.md) - `test` blocks, `MemFs`, deterministic simulation, property testing, and `pkg/verify` model checking.
+- [Traps Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/traps.md) - Common compiler and runtime traps, CLI refusals, and current language gaps.
 - [UI & TUI Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/ui.md) - Building native GPU-rendered desktop/mobile/web UIs with `pkg/ui` and terminal apps with `pkg/tui`.
 - [Performance Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/perf.md) - Profiling, benchmarking, `@budget`, `@overflow`, SIMD, and avoiding hidden clones.
 - [FFI & WebAssembly Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/ffi.md) - C interop, `extern service`, `@export`, `abi.C`, library builds, and WebAssembly targets.
@@ -68,13 +77,16 @@ Built directly into the `blood` CLI (`blood guide <topic>`) and readable online:
 - [Blood Style Guide](https://github.com/anomalyco/blood/blob/dev/docs/blood-style.md) - House style for packages, visibility, tests, build DSLs, and linting.
 - [Blood Lexicon](https://github.com/anomalyco/blood/blob/dev/docs/lexicon.md) - Canonical naming conventions and folder layout guidelines.
 - [Blood Defaults](https://github.com/anomalyco/blood/blob/dev/docs/blood-defaults.md) - Runtime and standard library defaults, trade-offs, and how to override them.
+- [Build Targets](https://github.com/anomalyco/blood/blob/dev/docs/targets.md) - Supported `--target` names, LLVM triples, emit outputs, and platform status.
 - [Compiler Workflow](https://github.com/anomalyco/blood/blob/dev/docs/compiler-workflow.md) - Guide to hacking on `compiler/`, `std/`, and `pkg/`.
+- [Upgrading Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/upgrading.md) - `blood update`, toolchain pins, `UPGRADE.md`, `api-diff.txt`, package updates, and `blood rewrite`.
 - [Windows Bootstrap Guide](https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md) - Experimental instructions for building and running Blood on Windows.
 
 ### Examples & Community Books
 
 - [Official Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Starter programs, EasyRacer structured-concurrency suite, streaming LLM gateway, and everyday backend apps (`todobackend`, `etl`, `webhook-hub`).
 - [Blood: The Complete Guide (`blood-book`)](https://github.com/grant-might/blood-book) - Community-written guidebook for learning the Blood programming language.
+- [bloodlings](https://github.com/matsilva/bloodlings) - Rustlings-style exercises for Blood, with 117 small exercises in 24 modules and a watch-mode runner.
 
 ## First-Party CLI Tools
 
@@ -116,6 +128,7 @@ Batteries included in the bloodstream under [`pkg/`](https://github.com/anomalyc
 - [config](https://github.com/anomalyco/blood/tree/dev/pkg/config) - Settings merged from `.env` and TOML with secrets redacted from errors.
 - [csv](https://github.com/anomalyco/blood/tree/dev/pkg/csv) - Reading and writing CSV and TSV.
 - [gguf](https://github.com/anomalyco/blood/tree/dev/pkg/gguf) - Model headers, metadata, and tensor tables in the GGUF format.
+- [html](https://github.com/anomalyco/blood/tree/dev/pkg/html) - WHATWG HTML decoding, sealed HTML, CSS, JS, and URL types, and context-aware escapers.
 - [md](https://github.com/anomalyco/blood/tree/dev/pkg/md) - Markdown and GFM rendering to HTML or terminal text.
 - [mermaid](https://github.com/anomalyco/blood/tree/dev/pkg/mermaid) - Diagram layout and SVG export for Mermaid.
 - [msgpack](https://github.com/anomalyco/blood/tree/dev/pkg/msgpack) - MessagePack encoding and decoding.
@@ -152,6 +165,7 @@ Gzip, Deflate, and Zstandard are built right into [`std/compress`](https://githu
 - [http](https://github.com/anomalyco/blood/tree/dev/pkg/http) - HTTP/1.1, HTTP/2, HTTP/3 (`http.h3`), HTTPS (`http.tls`), routing, SSE, WebSockets, and `@derive(http.Api)`.
 - [jsonrpc](https://github.com/anomalyco/blood/tree/dev/pkg/jsonrpc) - JSON-RPC 2.0 messages, clients, and servers.
 - [jwt](https://github.com/anomalyco/blood/tree/dev/pkg/jwt) - JSON Web Token signing and verification (pre-alpha, unaudited).
+- [mcp](https://github.com/anomalyco/blood/tree/dev/pkg/mcp) - Model Context Protocol server core and newline-delimited JSON-RPC stdio transport.
 - [quic](https://github.com/anomalyco/blood/tree/dev/pkg/quic) - Transport for QUIC over ngtcp2 and OpenSSL.
 - [tls](https://github.com/anomalyco/blood/tree/dev/pkg/tls) - Certificate verification and TLS 1.3 with socket separation (`tls.io`; pre-alpha, unaudited).
 
@@ -224,6 +238,7 @@ Gzip, Deflate, and Zstandard are built right into [`std/compress`](https://githu
 - [Git](https://github.com/anomalyco/blood/tree/dev/pkg/git) - Read local Git repositories (index, objects, refs, history, diffs, and status).
 - [jni](https://github.com/anomalyco/blood/tree/dev/pkg/jni) - Java Native Interface bindings.
 - [log](https://github.com/anomalyco/blood/tree/dev/pkg/log) - Sinks for `std.Log` including stderr, files, memory, and OpenTelemetry (`log.otlp`).
+- [lua](https://github.com/anomalyco/blood/tree/dev/pkg/lua) - Pure-Blood, sandboxed Lua 5.1 interpreter.
 - [metrics](https://github.com/anomalyco/blood/tree/dev/pkg/metrics) - Prometheus counters, gauges, and histograms.
 - [objc](https://github.com/anomalyco/blood/tree/dev/pkg/objc) - Objective-C interop for Apple platforms.
 - [otel](https://github.com/anomalyco/blood/tree/dev/pkg/otel) - OpenTelemetry distributed tracing.
@@ -244,7 +259,9 @@ Ports, bold rewrites, and cross-ecosystem bridges — pumping fresh Blood into s
 - [bsoup](https://github.com/dallas-ng/bsoup) - Port of Python's Beautiful Soup that parses, searches, edits and prints HTML, even when it is broken.
 - [BTaffy](https://github.com/six-tech/BTaffy) - Port of the Taffy CSS layout engine to Blood with Flexbox, Grid, Block, and Float.
 - [Crimson](https://github.com/mikketa/Crimson) - Unofficial early-stage port of Minecraft: Java Edition 26.3 to Blood.
+- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local rebuilt in Blood, with scrape, crawl, map, and serve commands.
 - [libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) - Port of Google's libphonenumber to Blood for parsing, validating, and formatting phone numbers.
+- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - Llama.cpp rebuilt in Blood, with Apple Metal and NVIDIA CUDA inference plus OpenAI and Anthropic APIs.
 - [marrow](https://github.com/Hona/marrow) - Standalone Minecraft mod loader written in Blood with fast startup, live reload, and headless testing.
 - [paint2blood](https://github.com/haalp/paint2blood) - Tool written in Blood that ports pure Python, Go, TypeScript, and Rust functions, checks each against the original, and benchmarks both.
 - [pgood](https://github.com/eeeebbbbrrrr/pgood) - Framework and tooling for writing PostgreSQL extensions in Blood.
@@ -272,6 +289,7 @@ Keep your syntax razor-sharp.
 - [Editor Support Overview](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Documentation for official Tree-sitter, TextMate/VS Code, Zed, and Neovim integrations.
 - [anomalyco/tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Official Tree-sitter grammar and generated C parser mirror for Blood.
 - [Neovim Integration](https://github.com/anomalyco/blood/tree/dev/editors/nvim) - Official Neovim filetype detection and `nvim-treesitter` configuration.
+- [Sublime Text Integration](https://github.com/anomalyco/blood/tree/dev/editors/sublime) - Official Sublime Text syntax highlighting for `.blood` files.
 - [TextMate & VS Code Extension](https://github.com/anomalyco/blood/tree/dev/editors/textmate) - Standalone TextMate grammar and VS Code extension (compatible with Cursor, Windsurf, VSCodium, and Shiki).
 - [Zed Extension (Official)](https://github.com/anomalyco/blood/tree/dev/editors/zed) - Official Zed syntax highlighting and language configuration extension.
 
@@ -282,11 +300,14 @@ Keep your syntax razor-sharp.
 - [blood-ts-mode](https://github.com/GodJeam/blood-ts-mode) - Emacs Tree-sitter major mode, Eglot LSP integration, and CLI workflow for Blood.
 - [blood-zed](https://github.com/WillCraig/blood-zed) - Community Zed extension adding syntax highlighting, LSP, tasks, and runnable tests.
 - [bloodier](https://github.com/onurceri/bloodier) - Unofficial code formatter, Test Explorer, and VS Code support for Blood.
+- [ij-blood](https://github.com/jonnyzzz/ij-blood) - Unofficial Blood language support for IntelliJ-based IDEs.
+- [vscode-blood](https://github.com/LegacyCodeHQ/vscode-blood) - VS Code extension for the Blood programming language, with a language server and compiler diagnostics.
 
 ## Community Libraries & Frameworks
 
 Fresh plasma from the community.
 
+- [batatui](https://github.com/orhun/batatui) - Blood library for cooking up terminal user interfaces, ported from Ratatui.
 - [blood-brotli](https://github.com/arch-fan/blood-brotli) - Brotli encoder with levels 0 to 11, streams, and dictionaries, also usable as a C library.
 - [blood-cages](https://github.com/build-on-blood/blood-cages) - Drop-in caps: [] security cages for Blood, exported over the C ABI for Python, Node, Go, and C hosts.
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages for Blood in one repository that takes pull requests.
@@ -304,6 +325,7 @@ Fresh plasma from the community.
 - [blood-yamux](https://github.com/AnonJon/blood-yamux) - Many streams over one connection, compatible with HashiCorp's yamux.
 - [Blood2D](https://github.com/sapatevaibhav/blood2D) - Code-first Android 2D game framework in Blood with Aseprite decoding, sprite batching, SDF text, saves, Vulkan/GLES 3.0 rendering, and AAudio sound.
 - [bloodbORM](https://github.com/pabloprx/bloodborm) - Experimental SQLite schema migrations generated from Blood structs.
+- [BloodDB](https://github.com/0xkernveil/BloodDB) - Embedded, single-file, versioned database with branches, 3-way merge, and exact SIMD vector search, written in Blood.
 - [BloodModel](https://github.com/snkh0111/BloodModel) - Native Blood library for entropy weighting, TOPSIS, and multi-criteria decision making, verified against Python Decimal.
 - [bloodrdp](https://github.com/orkuhh/bloodrdp) - Fast RDP client library written in Blood.
 - [bloodvh](https://github.com/lassenordahl/bloodvh) - Mesh BVH library for raycasts, mouse picking, closest points, and collision tests.
@@ -318,6 +340,7 @@ Fresh plasma from the community.
 - [ichor (pc-style)](https://github.com/pc-style/ichor) - GPU-accelerated native UI framework for macOS with text editing, lists, menus, and VoiceOver support.
 - [macml-blood](https://github.com/pottekkat/macml-blood) - Library for Apple's on-device text recognition, speech, translation, language analysis, and language model on macOS.
 - [marrow (codepawl)](https://github.com/codepawl/marrow) - PyTorch-compatible tensor, autograd, neural network, optimizer, tokenizer, and .pt2 runtime in Blood.
+- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Character-level GPT trainer and sampler in pure, dependency-free Blood.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library with every method and type, long polling, webhooks, and files.
 - [uuid](https://github.com/superintelligenceco/uuid) - Zero-allocation RFC 9562 UUID (v4/v5/v7 + monotonic v7), ULID, and NanoID library for Blood.
 
@@ -341,9 +364,12 @@ Real software built in Blood.
 - [blood-watchexec](https://github.com/yuseferi/blood-watchexec) - Runs a command again whenever files change, a partial port of watchexec, written in Blood.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Sandboxed virtual Bash shell and in-memory VFS in pure Blood with GNU parity, native CLI, C ABI, and zero-import WebAssembly.
 - [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
+- [bloodmotion](https://github.com/bikinmotion/bloodmotion) - HTML to video engine written in Blood that renders pages without a browser.
+- [bloodql](https://github.com/UrosNikolic/bloodql) - Database GUI for PostgreSQL, MySQL, SQLite, and ClickHouse on macOS and Linux, written in Blood.
 - [bloodshot](https://github.com/anomalyco/bloodshot) - Code-first film studio written in Blood, combining 3D modeling, path tracing, simulation, motion graphics, compositing, editing, and sound mixing.
 - [bloodver](https://github.com/wezter96/bloodver) - Native SemVer release checker written in Blood.
 - [claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.
+- [clot](https://github.com/isthisben/clot) - Native macOS screen recorder and MCP server written in Blood and Objective-C.
 - [eda](https://github.com/ashaney/eda) - Miller-columns terminal file manager written in Blood.
 - [FaceTidy](https://github.com/adb-lab/facetidy) - Sort photos and videos into one folder per person on Windows, offline.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Multi-core and GPU-accelerated Smith-Waterman DNA/protein sequence search and alignment tool for macOS, written in Blood.
@@ -352,7 +378,9 @@ Real software built in Blood.
 - [hemogram](https://github.com/AmanoTeam/hemogram) - Experimental Telegram MTProto client written in Blood.
 - [hird](https://github.com/aoprisan/hird/tree/main/blood) - Experimental shared task queue and memory for coding agents, with a CLI, terminal and web boards, and MCP and HTTP servers, reimplemented in Blood from the Rust original.
 - [LeakCheck](https://github.com/build-on-blood/bloodline) - Scans a document for secrets before it goes out, reporting line, kind, and column — never the secret itself.
+- [leech](https://github.com/cyriltovena/leech) - Native disk explorer written in Blood that finds large files, reviews worktrees, and clears build caches.
 - [markdown-ide-in-blood](https://github.com/matthewbub/markdown-ide-in-blood) - Markdown-based IDE written in Blood.
+- [napkin-canvas](https://github.com/rassul-red/napkin-canvas) - Mac app that shows coding-agent designs on one live board, written in Blood with no browser inside.
 - [odst](https://github.com/jackbisceglia/odst) - Lightweight multi-harness orchestration tool written in Blood.
 - [rhumb-tiler](https://github.com/swork1/rhumb-tiler) - Fast vector tile builder written in Blood.
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.
@@ -386,7 +414,11 @@ Find fellow donors, builders, and bug hunters.
 
 - [Anomaly on GitHub](https://github.com/anomalyco) - Organization behind Blood, OpenCode, Rune, Thorn, and Tear.
 - [Blood Issue Tracker](https://github.com/anomalyco/blood/issues) - Official bug reports, language proposals, and roadmap discussions.
+- [Blood Watch](https://blood-watch.kit-langton.workers.dev) - Hourly ecosystem tracker for public Blood repositories on GitHub.
+- [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates, and a hermetic builder for the Blood programming language.
 - [blood-skills](https://github.com/build-on-blood/blood-skills) - Coding-agent skills for writing, gating, and verifying Blood projects.
+- [blood.nix](https://github.com/sakompella/blood.nix) - Nix packaging for Blood and `buildBloodPackage` for Blood projects.
+- [setup-blood](https://github.com/acifani/setup-blood) - GitHub Action that installs the Blood programming language in CI.
 
 ## Drop Your Blood
 
