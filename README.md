@@ -1,11 +1,11 @@
 # Awesome Blood 🩸 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated blood bank of resources, libraries, tools, transfusions, stories, and projects for [**Blood**](https://blood-lang.org) — Anomaly's *"stupidly fast language for building anything."*
+> A curated blood bank of resources, libraries, tools, transfusions, stories, and projects for **Blood** — Anomaly's *"stupidly fast language for building anything."*
 
 Zero `unsafe`. No garbage collector. No lifetime gymnastics. Typed effects (`needs` / `fails`), structured concurrency, built-in model checking, millisecond incremental checks, and enough batteries to power a whole lab.
 
 > [!NOTE]
-> Blood is early pre-alpha and evolves fast with no backward compatibility guarantees before 1.0. This list tracks the [Anomaly Blood](https://github.com/anomalyco/blood) language ecosystem (not unrelated projects sharing the name).
+> Blood is early pre-alpha and evolves fast with no backward compatibility guarantees before 1.0. This list tracks the Anomaly Blood language ecosystem (not unrelated projects sharing the name).
 
 ## Contents
 
@@ -35,7 +35,7 @@ Zero `unsafe`. No garbage collector. No lifetime gymnastics. Typed effects (`nee
 
 ## Official
 
-Straight from the source at [Anomaly](https://github.com/anomalyco).
+Straight from the source at Anomaly.
 
 - [blood-lang.org](https://blood-lang.org) - Official website for the Blood programming language.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - Official self-hosting compiler, standard library, first-party packages, and CLI tools.
@@ -112,48 +112,48 @@ Batteries included in the bloodstream under [`pkg/`](https://github.com/anomalyc
 ### Data Formats
 
 - [arrow](https://github.com/anomalyco/blood/tree/dev/pkg/arrow) - Apache Arrow arrays, record batches, compute kernels, and IPC files.
-- [cbor](https://github.com/anomalyco/blood/tree/dev/pkg/cbor) - CBOR encoding and decoding.
+- [cbor](https://github.com/anomalyco/blood/tree/dev/pkg/cbor) - Encoding and decoding for CBOR.
 - [config](https://github.com/anomalyco/blood/tree/dev/pkg/config) - Settings merged from `.env` and TOML with secrets redacted from errors.
-- [csv](https://github.com/anomalyco/blood/tree/dev/pkg/csv) - CSV and TSV reading and writing.
-- [gguf](https://github.com/anomalyco/blood/tree/dev/pkg/gguf) - GGUF model headers, metadata, and tensor tables.
+- [csv](https://github.com/anomalyco/blood/tree/dev/pkg/csv) - Reading and writing CSV and TSV.
+- [gguf](https://github.com/anomalyco/blood/tree/dev/pkg/gguf) - Model headers, metadata, and tensor tables in the GGUF format.
 - [md](https://github.com/anomalyco/blood/tree/dev/pkg/md) - Markdown and GFM rendering to HTML or terminal text.
-- [mermaid](https://github.com/anomalyco/blood/tree/dev/pkg/mermaid) - Mermaid diagram layout and SVG export.
+- [mermaid](https://github.com/anomalyco/blood/tree/dev/pkg/mermaid) - Diagram layout and SVG export for Mermaid.
 - [msgpack](https://github.com/anomalyco/blood/tree/dev/pkg/msgpack) - MessagePack encoding and decoding.
 - [parquet](https://github.com/anomalyco/blood/tree/dev/pkg/parquet) - Apache Parquet reader.
-- [pdf](https://github.com/anomalyco/blood/tree/dev/pkg/pdf) - PDF reading, splitting, merging, and raw text extraction.
+- [pdf](https://github.com/anomalyco/blood/tree/dev/pkg/pdf) - Reading, splitting, merging, and raw text extraction for PDF documents.
 - [proto](https://github.com/anomalyco/blood/tree/dev/pkg/proto) - Protobuf encoding, decoding, and code generation (`proto.gen`).
 - [semver](https://github.com/anomalyco/blood/tree/dev/pkg/semver) - Semantic versions and version requirements.
 - [toml](https://github.com/anomalyco/blood/tree/dev/pkg/toml) - Comment-preserving TOML parser, editor, and formatter.
 - [xml](https://github.com/anomalyco/blood/tree/dev/pkg/xml) - Streaming XML 1.0 chunk scanner.
-- [yaml](https://github.com/anomalyco/blood/tree/dev/pkg/yaml) - YAML 1.2.2 parser and writer.
+- [yaml](https://github.com/anomalyco/blood/tree/dev/pkg/yaml) - Parser and writer for YAML 1.2.2.
 
 ### Compression & Archives
 
 Gzip, Deflate, and Zstandard are built right into [`std/compress`](https://github.com/anomalyco/blood/tree/dev/std/compress).
 
-- [brotli](https://github.com/anomalyco/blood/tree/dev/pkg/brotli) - Brotli decoder.
-- [lz4](https://github.com/anomalyco/blood/tree/dev/pkg/lz4) - LZ4 blocks and frames.
-- [snappy](https://github.com/anomalyco/blood/tree/dev/pkg/snappy) - Snappy blocks and frames.
+- [brotli](https://github.com/anomalyco/blood/tree/dev/pkg/brotli) - Decoder for Brotli-compressed data.
+- [lz4](https://github.com/anomalyco/blood/tree/dev/pkg/lz4) - Blocks and frames for LZ4.
+- [snappy](https://github.com/anomalyco/blood/tree/dev/pkg/snappy) - Blocks and frames for Snappy.
 - [tar](https://github.com/anomalyco/blood/tree/dev/pkg/tar) - USTAR, PAX, and GNU tar archives.
-- [xz](https://github.com/anomalyco/blood/tree/dev/pkg/xz) - XZ and LZMA2 compression.
-- [zip](https://github.com/anomalyco/blood/tree/dev/pkg/zip) - ZIP archive reading and writing.
+- [xz](https://github.com/anomalyco/blood/tree/dev/pkg/xz) - Compression with XZ and LZMA2.
+- [zip](https://github.com/anomalyco/blood/tree/dev/pkg/zip) - Archive reading and writing for ZIP files.
 
 ### Databases
 
 - [bsqlite](https://github.com/anomalyco/blood/tree/dev/pkg/bsqlite) - Pure-Blood SQLite 3 reader and writer with C ABI and WebAssembly support (`bsqlite.cabi`).
 - [kv](https://github.com/anomalyco/blood/tree/dev/pkg/kv) - Embedded key-value store.
 - [pg](https://github.com/anomalyco/blood/tree/dev/pkg/pg) - PostgreSQL client.
-- [redis](https://github.com/anomalyco/blood/tree/dev/pkg/redis) - Redis client.
+- [Redis](https://github.com/anomalyco/blood/tree/dev/pkg/redis) - Client for Redis.
 - [sql](https://github.com/anomalyco/blood/tree/dev/pkg/sql) - Unified strongly-typed SQL interface (`sql`, `sql.sqlite`, `sql.pg`) backed by `bsqlite` or `pg`.
 
 ### Networking
 
-- [grpc](https://github.com/anomalyco/blood/tree/dev/pkg/grpc) - gRPC clients and servers.
+- [grpc](https://github.com/anomalyco/blood/tree/dev/pkg/grpc) - Clients and servers for gRPC.
 - [http](https://github.com/anomalyco/blood/tree/dev/pkg/http) - HTTP/1.1, HTTP/2, HTTP/3 (`http.h3`), HTTPS (`http.tls`), routing, SSE, WebSockets, and `@derive(http.Api)`.
 - [jsonrpc](https://github.com/anomalyco/blood/tree/dev/pkg/jsonrpc) - JSON-RPC 2.0 messages, clients, and servers.
 - [jwt](https://github.com/anomalyco/blood/tree/dev/pkg/jwt) - JSON Web Token signing and verification (pre-alpha, unaudited).
-- [quic](https://github.com/anomalyco/blood/tree/dev/pkg/quic) - QUIC transport over ngtcp2 and OpenSSL.
-- [tls](https://github.com/anomalyco/blood/tree/dev/pkg/tls) - TLS 1.3 and certificate verification with socket separation (`tls.io`; pre-alpha, unaudited).
+- [quic](https://github.com/anomalyco/blood/tree/dev/pkg/quic) - Transport for QUIC over ngtcp2 and OpenSSL.
+- [tls](https://github.com/anomalyco/blood/tree/dev/pkg/tls) - Certificate verification and TLS 1.3 with socket separation (`tls.io`; pre-alpha, unaudited).
 
 ### Text & Search
 
@@ -171,7 +171,7 @@ Gzip, Deflate, and Zstandard are built right into [`std/compress`](https://githu
 - [blas](https://github.com/anomalyco/blood/tree/dev/pkg/blas) - Vector and matrix routines in Blood or via Accelerate and OpenBLAS (`blas.cblas`).
 - [cache](https://github.com/anomalyco/blood/tree/dev/pkg/cache) - Bounded caches with LRU or TinyLFU eviction and TTL expiry.
 - [decimal](https://github.com/anomalyco/blood/tree/dev/pkg/decimal) - Exact decimal arithmetic for financial calculations.
-- [graph](https://github.com/anomalyco/blood/tree/dev/pkg/graph) - Graph data structures, traversals, and shortest paths.
+- [graph](https://github.com/anomalyco/blood/tree/dev/pkg/graph) - Data structures, traversals, and shortest paths.
 - [kmeans](https://github.com/anomalyco/blood/tree/dev/pkg/kmeans) - K-means clustering.
 - [math](https://github.com/anomalyco/blood/tree/dev/pkg/math) - 2D/3D vectors, matrices, quaternions, and LaTeX math layout (`math.tex`).
 - [pool](https://github.com/anomalyco/blood/tree/dev/pkg/pool) - Bounded pools for connections and reusable resources.
@@ -188,14 +188,14 @@ Gzip, Deflate, and Zstandard are built right into [`std/compress`](https://githu
 > All cryptography and TLS packages in Blood are early pre-alpha and unaudited. Do not use them in production.
 
 - [bls](https://github.com/anomalyco/blood/tree/dev/pkg/bls) - BLS12-381 signatures via `blst`.
-- [kzg](https://github.com/anomalyco/blood/tree/dev/pkg/kzg) - KZG polynomial commitments via `blst`.
-- [merkle](https://github.com/anomalyco/blood/tree/dev/pkg/merkle) - Merkle trees and inclusion proofs.
+- [kzg](https://github.com/anomalyco/blood/tree/dev/pkg/kzg) - Polynomial commitments for KZG via `blst`.
+- [merkle](https://github.com/anomalyco/blood/tree/dev/pkg/merkle) - Hash trees and inclusion proofs.
 - [secp256k1](https://github.com/anomalyco/blood/tree/dev/pkg/secp256k1) - ECDSA verification and key recovery via `libsecp256k1`.
 
 ### Interfaces
 
 - [pty](https://github.com/anomalyco/blood/tree/dev/pkg/pty) - Pseudo-terminal process runner.
-- [terminal](https://github.com/anomalyco/blood/tree/dev/pkg/terminal) - Terminal screens, input decoding, and rendering primitives.
+- [terminal](https://github.com/anomalyco/blood/tree/dev/pkg/terminal) - Screens, input decoding, and rendering primitives.
 - [tui](https://github.com/anomalyco/blood/tree/dev/pkg/tui) - Full-screen and inline terminal UI framework.
 - [ui](https://github.com/anomalyco/blood/tree/dev/pkg/ui) - GPU-accelerated native UI framework for macOS, Linux, Windows, iOS, Android, and Web (`ui.web`, `ui.app`, `ui.desktop`, `ui.terminal`).
 - [vt](https://github.com/anomalyco/blood/tree/dev/pkg/vt) - Headless virtual terminal emulator.
@@ -203,17 +203,17 @@ Gzip, Deflate, and Zstandard are built right into [`std/compress`](https://githu
 ### Graphics, Audio & Time
 
 - [audio](https://github.com/anomalyco/blood/tree/dev/pkg/audio) - Sound synthesis, musical scores, and built-in effects (`audio.sfx`).
-- [color](https://github.com/anomalyco/blood/tree/dev/pkg/color) - Color spaces, color corrections, and `.cube` LUTs.
-- [ffv1](https://github.com/anomalyco/blood/tree/dev/pkg/ffv1) - FFV1 lossless video frame encoder and decoder.
-- [flac](https://github.com/anomalyco/blood/tree/dev/pkg/flac) - FLAC lossless audio reader and writer.
+- [color](https://github.com/anomalyco/blood/tree/dev/pkg/color) - Working with color spaces, corrections, and `.cube` LUTs.
+- [ffv1](https://github.com/anomalyco/blood/tree/dev/pkg/ffv1) - Lossless video frame encoder and decoder in FFV1.
+- [flac](https://github.com/anomalyco/blood/tree/dev/pkg/flac) - Lossless audio reader and writer for FLAC.
 - [gpu](https://github.com/anomalyco/blood/tree/dev/pkg/gpu) - Building blocks for GPU hosts with a simulator for deterministic tests.
-- [image](https://github.com/anomalyco/blood/tree/dev/pkg/image) - Image decoding, resizing, and encoding with C ABI and WebAssembly support (`image.cabi`).
+- [image](https://github.com/anomalyco/blood/tree/dev/pkg/image) - Decoding, resizing, and encoding with C ABI and WebAssembly support (`image.cabi`).
 - [materials](https://github.com/anomalyco/blood/tree/dev/pkg/materials) - OpenPBR materials and procedural surfaces.
 - [motion](https://github.com/anomalyco/blood/tree/dev/pkg/motion) - Springs, easing curves, and animation sequences.
 - [noise](https://github.com/anomalyco/blood/tree/dev/pkg/noise) - Seeded procedural noise generators.
 - [shader](https://github.com/anomalyco/blood/tree/dev/pkg/shader) - WGSL fragment shaders that can also run on the CPU.
-- [svg](https://github.com/anomalyco/blood/tree/dev/pkg/svg) - SVG parser and CPU rasterizer.
-- [time](https://github.com/anomalyco/blood/tree/dev/pkg/time) - Time zone database and conversions.
+- [svg](https://github.com/anomalyco/blood/tree/dev/pkg/svg) - Parser and CPU rasterizer for SVG.
+- [time](https://github.com/anomalyco/blood/tree/dev/pkg/time) - Database of time zones and conversions.
 - [timeline](https://github.com/anomalyco/blood/tree/dev/pkg/timeline) - Frame and shutter timing utilities for video.
 
 ### Systems & Testing
@@ -221,7 +221,7 @@ Gzip, Deflate, and Zstandard are built right into [`std/compress`](https://githu
 - [abi](https://github.com/anomalyco/blood/tree/dev/pkg/abi) - Generate C, Metal, WGSL, and HLSL headers directly from Blood structs.
 - [binfmt](https://github.com/anomalyco/blood/tree/dev/pkg/binfmt) - Parsers for ELF, Mach-O, PE, archives, and DWARF line tables.
 - [core](https://github.com/anomalyco/blood/tree/dev/pkg/core) - Shared core types (`blood_core`) for assets, snapshots, and caches.
-- [git](https://github.com/anomalyco/blood/tree/dev/pkg/git) - Read local Git repositories (index, objects, refs, history, diffs, and status).
+- [Git](https://github.com/anomalyco/blood/tree/dev/pkg/git) - Read local Git repositories (index, objects, refs, history, diffs, and status).
 - [jni](https://github.com/anomalyco/blood/tree/dev/pkg/jni) - Java Native Interface bindings.
 - [log](https://github.com/anomalyco/blood/tree/dev/pkg/log) - Sinks for `std.Log` including stderr, files, memory, and OpenTelemetry (`log.otlp`).
 - [metrics](https://github.com/anomalyco/blood/tree/dev/pkg/metrics) - Prometheus counters, gauges, and histograms.
@@ -323,7 +323,7 @@ Playful experiments, fluid sims, and literal drops of blood for mines.
 
 ## Stories & Field Notes
 
-Deep dives, benchmark write-ups, security audits, and pre-alpha war stories. Wrote a blog post, migration diary, or "I rewrote X in Blood at 2 AM" tale? [Drop your blood](#drop-your-blood)!
+Deep dives, benchmark write-ups, security audits, and pre-alpha war stories. Wrote a blog post, migration diary, or "I rewrote X in Blood at 2 AM" tale? Drop your blood!
 
 - [Anomaly Radar](https://github.com/minpeter/anomaly-radar) - Independent field archive tracking releases, films, and builders across Anomaly and OpenCode.
 - [Security & Ownership Gaps](https://github.com/anomalyco/blood/blob/dev/.github/SECURITY.md) - Honest breakdown of what Blood's ownership checker currently protects and where the known pre-alpha gaps are.
@@ -342,8 +342,6 @@ Find fellow donors, builders, and bug hunters.
 Built a package? Pulled off a wild **Blood Transfusion** (port/rewrite)? Shipped a benchmark or survived a pre-alpha war story?
 
 **Drop your blood** by opening a pull request — check the [donor screening guide](CONTRIBUTING.md) first so your donation clears smoothly.
-
-## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
