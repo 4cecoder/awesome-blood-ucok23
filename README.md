@@ -74,8 +74,7 @@ Built directly into the `blood` CLI (`blood guide <topic>`) and readable online:
 - [Performance Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/perf.md) - Profiling, benchmarking, `@budget`, `@overflow`, SIMD, and avoiding hidden clones.
 - [FFI & WebAssembly Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/ffi.md) - C interop, `extern service`, `@export`, `abi.C`, library builds, and WebAssembly targets.
 - [Ownership Specification](https://github.com/anomalyco/blood/blob/dev/docs/features/ownership-spec.md) - The sixteen ownership rules with accepted and rejected example programs.
-- [Blood Style Guide](https://github.com/anomalyco/blood/blob/dev/docs/blood-style.md) - House style for packages, visibility, tests, build DSLs, and linting.
-- [Blood Lexicon](https://github.com/anomalyco/blood/blob/dev/docs/lexicon.md) - Canonical naming conventions and folder layout guidelines.
+- [Blood Style Guide](https://github.com/anomalyco/blood/blob/dev/docs/style.md) - House style, naming, folders, visibility, APIs, build DSLs, and linting.
 - [Blood Defaults](https://github.com/anomalyco/blood/blob/dev/docs/blood-defaults.md) - Runtime and standard library defaults, trade-offs, and how to override them.
 - [Build Targets](https://github.com/anomalyco/blood/blob/dev/docs/targets.md) - Supported `--target` names, LLVM triples, emit outputs, and platform status.
 - [Compiler Workflow](https://github.com/anomalyco/blood/blob/dev/docs/compiler-workflow.md) - Guide to hacking on `compiler/`, `std/`, and `pkg/`.
@@ -320,7 +319,7 @@ Fresh plasma from the community.
 - [blood-i18n](https://github.com/FernandoX7/blood-i18n) - Pure-Blood internationalization library (`caps: []`, zero FFI, 0-import WebAssembly) with 10.5 ns zero-alloc plurals, exact currencies, dates, units, RTL, Unicode MessageFormat 2.0, and XSS-safe HTML.
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates JSON replies from an OpenAI-compatible model against a schema and retries with the exact validation errors.
 - [blood-jsonc](https://github.com/AnonJon/blood-jsonc) - JSONC reader and editor that keeps comments and layout intact.
-- [blood-mail](https://github.com/simciudev/blood-mail) - Email library with HTML templates, SMTP delivery, 11 provider APIs and an in-memory test outbox.
+- [blood-mail](https://github.com/simciudev/blood-mail) - Email library with HTML templates, SMTP delivery, 15 provider APIs and an in-memory test outbox.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
 - [blood-native](https://github.com/erkamyaman/blood-native) - Write iOS and Android apps in Blood with real native views, run and built with Expo.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode canonical decomposition (NFD) library for Blood.
@@ -352,7 +351,7 @@ Fresh plasma from the community.
 - [marrow (codepawl)](https://github.com/codepawl/marrow) - PyTorch-compatible tensor, autograd, neural network, optimizer, tokenizer, and .pt2 runtime in Blood.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Character-level GPT trainer and sampler in pure, dependency-free Blood.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library with every method and type, long polling, webhooks, and files.
-- [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) - Port of the Three.js r188 API to Blood on WebGPU, for the browser and native Linux. Early, in progress.
+- [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) - Port of the Three.js r188 API to Blood on WebGPU, for the browser and native Linux, with full v1 API coverage.
 - [uuid](https://github.com/superintelligenceco/uuid) - Zero-allocation RFC 9562 UUID (v4/v5/v7 + monotonic v7), ULID, and NanoID library for Blood.
 
 ## Community Applications & CLI Tools
@@ -393,7 +392,6 @@ Real software built in Blood.
 - [hird](https://github.com/aoprisan/hird/tree/main/blood) - Experimental shared task queue and memory for coding agents, with a CLI, terminal and web boards, and MCP and HTTP servers, reimplemented in Blood from the Rust original.
 - [LeakCheck](https://github.com/build-on-blood/bloodline) - Scans a document for secrets before it goes out, reporting line, kind, and column — never the secret itself.
 - [leech](https://github.com/cyriltovena/leech) - Native disk explorer written in Blood that finds large files, reviews worktrees, and clears build caches.
-- [markdown-ide-in-blood](https://github.com/matthewbub/markdown-ide-in-blood) - Markdown-based IDE written in Blood.
 - [napkin-canvas](https://github.com/rassul-red/napkin-canvas) - Mac app that shows coding-agent designs on one live board, written in Blood with no browser inside.
 - [odst](https://github.com/jackbisceglia/odst) - Lightweight multi-harness orchestration tool written in Blood.
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) - Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.
