@@ -311,6 +311,7 @@ Keep your syntax razor-sharp.
 Fresh plasma from the community.
 
 - [batatui](https://github.com/orhun/batatui) - Blood library for cooking up terminal user interfaces, ported from Ratatui.
+- [Blood Engine](https://github.com/4cecoder/bloodengine) - Early-stage 3D game engine for Apple silicon Macs, with rollback netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town.
 - [blood-brotli](https://github.com/arch-fan/blood-brotli) - Brotli encoder with levels 0 to 11, streams, and dictionaries, also usable as a C library.
 - [blood-cages](https://github.com/build-on-blood/blood-cages) - Drop-in caps: [] security cages for Blood, exported over the C ABI for Python, Node, Go, and C hosts.
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages for Blood in one repository that takes pull requests.
